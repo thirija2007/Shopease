@@ -1,32 +1,78 @@
-# Shopease
-# HTML Basics – My First Webpage
+# Shopease – Online Shopping Website
 
 ## Project Overview
-This project is a simple webpage created using HTML. It introduces basic HTML elements and displays information about me, my hobbies, and favourite subjects.
+Shopease is an online shopping website that helps users shop for products easily. Users can explore different products, check prices, search for items, and add their favourite products to the cart.
 
-## Core Features
+The website aims to make online shopping simple, comfortable, and convenient.
 
-- **Hello World** – Display a welcome message.
-- **About Me** – Introduce myself.
-- **Ordered List** – Display programming languages.
-- **Unordered List** – Display front-end technologies.
-- **My Hobbies** – Show my hobbies.
-- **Favourite Subjects** – List my favourite subjects.
+## Project Objectives
+- Create an easy-to-use shopping website.
+- Display different products with details.
+- Help users find products quickly.
+- Provide a simple shopping cart.
+- Improve the online shopping experience.
 
-## Project Workflow
+## Main Features
 
-1. Open the webpage in a browser.
-2. View the welcome message.
-3. Read the About Me section.
-4. Explore the ordered and unordered lists.
-5. View my hobbies and favourite subjects.
+### 1. Home Page
+- Display the website name and navigation menu.
+- Show popular products.
+- Display special offers.
 
-## Objective
+### 2. Product Section
+- View different products.
+- Display product images and prices.
+- Browse products by category.
 
-To learn basic HTML structure and practice creating a simple webpage.
+### 3. Search and Filter
+- Search products by name.
+- Find products based on categories.
+- Sort products by price.
+
+### 4. Shopping Cart
+- Add products to the cart.
+- Remove unwanted products.
+- Update product quantity.
+- View the total amount.
+
+### 5. Wishlist
+- Save favourite products.
+- View saved items.
+- Remove products from the wishlist.
+
+### 6. Checkout
+- Enter customer details.
+- Check the selected products.
+- Place an order.
 
 ## Technologies Used
 
-- HTML5
-- Visual Studio Code
-- Web Browser
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Website design |
+| JavaScript | Website functionality |
+| React.js | Frontend development |
+| Vite | Development tool |
+| Git & GitHub | Project management |
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Open the project folder.
+3. Run `npm install`.
+4. Run `npm run dev`.
+5. Open the local URL in your browser.
+
+## Future Enhancements
+- User login and registration.
+- Online payment options.
+- Customer reviews.
+- Order tracking.
+- Admin panel.
+
+## Project Details
+- **Project Name:** Shopease
+- **Project Type:** E-Commerce Website
+- **Frontend:** React.js
+- **Build Tool:** Vite
